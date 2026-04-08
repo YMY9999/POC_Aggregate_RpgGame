@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="RpgGame.Api/RpgGame.Api.csproj" />
+  <Project Path="RpgGame.Application/RpgGame.Application.csproj" />
+  <Project Path="RpgGame.Domain/RpgGame.Domain.csproj" />
+  <Project Path="RpgGame.Infrastructure/RpgGame.Infrastructure.csproj" />
+</Solution>
